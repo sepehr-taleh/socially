@@ -117,7 +117,7 @@ npm, pnpm, or yarn
 Installation
 Clone the repository:
 
-git clone https://github.com/rezabanihabib/quera-socially.git
+
 cd quera-socially
 Install dependencies:
 
